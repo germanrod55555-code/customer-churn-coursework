@@ -2,7 +2,7 @@
 
 ## Открыть программу в браузере
 
-**[Запустить интерактивную демонстрацию](https://german-coursework-lab.lastingpiece10.chatgpt.site/data/)**
+**[Запустить интерактивную демонстрацию](https://germanrod55555-code.github.io/german/data/)**
 
 Сохранённая модель рассчитывает прогноз прямо на устройстве: можно изменить профиль, открыть пример или обработать CSV. Установка и регистрация не нужны, введённые данные не отправляются на сервер. Это дополнительная версия для демонстрации: CSV до 8 МБ и 10 000 строк. Parquet, обучение и обработка больших файлов остаются в полной Python-программе. Предсказания сверены с сохранённой моделью на 4 150 профилях.
 
@@ -67,5 +67,5 @@ python -m unittest discover -s tests -v
 
 - [Курсовая Word](%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/01%20%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F.%20%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B8%D0%B5%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5.%20%D0%90%D0%B1%D0%B5%D0%BB%D1%8C%D1%86%D0%B5%D0%B2%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%20%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B5%D0%B2%D0%B8%D1%87.docx).
 - [Курсовая PDF](%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/01%20%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F.%20%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B8%D0%B5%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5.%20%D0%90%D0%B1%D0%B5%D0%BB%D1%8C%D1%86%D0%B5%D0%B2%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%20%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B5%D0%B2%D0%B8%D1%87.pdf).
-- [Открыть программу в браузере](https://german-coursework-lab.lastingpiece10.chatgpt.site/data/).
-- [Контрольный пример: код и результат](https://german-coursework-lab.lastingpiece10.chatgpt.site/data/example.html).
+- [Открыть программу в браузере](https://germanrod55555-code.github.io/german/data/).
+- [Контрольный пример: код и результат](https://germanrod55555-code.github.io/german/data/example.html).
