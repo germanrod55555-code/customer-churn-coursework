@@ -1,3 +1,4 @@
 * text=auto
 *.bat text eol=crlf
 *.csv text eol=lf
+data/customer_churn.csv -text -eol
