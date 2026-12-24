@@ -1,4 +1,4 @@
-"""Рисунки и дополнительные сводки из сохраненных результатов эксперимента."""
+"""Рисунки и дополнительные сводки из сохраненных результатов расчёта."""
 from pathlib import Path
 import json
 import sys
@@ -14,7 +14,7 @@ sys.path.insert(0,str(ROOT/'src'))
 from churn import load_data, FEATURES
 FIG=ROOT/'figures'; FIG.mkdir(exist_ok=True)
 R=ROOT/'results'; M=json.loads((R/'metrics.json').read_text(encoding='utf-8'))
-plt.rcParams.update({'font.family':'DejaVu Sans','font.size':11,'axes.spines.top':False,
+plt.rcParams.update({'font.family':'Times New Roman','font.size':11,'axes.spines.top':False,
                     'axes.spines.right':False,'axes.titleweight':'bold','savefig.dpi':190})
 BLUE='#315C84'; ORANGE='#B25F2A'; GRAY='#7A8793'
 NAMES={'dummy':'Базовая модель','logistic':'Логистическая регрессия','forest':'Случайный лес','boosting':'Градиентный бустинг'}
@@ -54,7 +54,7 @@ def build():
     axes[0].plot([0,1],[0,1],ls='--',color=GRAY);axes[0].set(xlabel='Доля ложных тревог',ylabel='Полнота',title='ROC на тесте')
     axes[1].step(re,pr,where='post',color=BLUE,label=f'AP = {M["test"]["ap"]:.3f}')
     axes[1].axhline(y.mean(),ls='--',color=GRAY,label=f'Базовый уровень {y.mean():.3f}')
-    axes[1].set(xlabel='Полнота',ylabel='Точность',title='Precision–Recall на тесте')
+    axes[1].set(xlabel='Полнота',ylabel='Точность',title='Precision-Recall на тесте')
     for ax in axes:ax.legend(fontsize=8);ax.grid(alpha=.15);ax.set_xlim(0,1);ax.set_ylim(0,1.03)
     save('04_curves.png')
     matrix=np.array(M['test']['confusion'])
@@ -68,7 +68,7 @@ def build():
     importance=pd.read_csv(R/'permutation_validation.csv').sort_values('mean_ap_drop')
     fig,ax=plt.subplots(figsize=(8,4.6))
     ax.barh([RUS[x] for x in importance.feature],importance.mean_ap_drop,xerr=importance.std_ap_drop,color=BLUE,capsize=3)
-    ax.set_xlabel('Снижение AP после перестановки признака');ax.set_title('Важность признаков на validation')
+    ax.set_xlabel('Снижение AP после перестановки признака');ax.set_title('Важность признаков на проверочной части')
     ax.grid(axis='x',alpha=.2);save('06_importance.png')
     ordered=pred.sort_values('probability',ascending=False,kind='stable')
     lift=[]
